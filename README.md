@@ -114,7 +114,25 @@ I focus on Business Intelligence, Data Analytics, and Data Solutions Development
     <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-VIEW%20REPOSITORIES-6D597A?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories">
   </a>
 </p>
+---
 
+## POWER BI PROJECTS
+<table>
+  <tr>
+    <td width="1000" align="center" valign="top">
+      <h3>Power BI Portfolio</h3>
+      <p>
+        <img src="https://img.shields.io/badge/DASHBOARDS-6D597A?style=flat-square" />
+        <img src="https://img.shields.io/badge/DATA%20VIZ-A88FAC?style=flat-square" />
+        <img src="https://img.shields.io/badge/UX%20UI-D9A5B3?style=flat-square" />
+      </p>
+      <p>Interactive dashboards and Business Intelligence tools in Power BI.</p>
+      <a href="https://github.com/Margie-Verduzco/Power-BI-Portfolio">
+        <img src="https://img.shields.io/badge/OPEN-PORTFOLIO-3D405B?style=for-the-badge&logo=github&logoColor=white" alt="Open Power BI Portfolio">
+      </a>
+    </td>
+  </tr>
+</table>
 ---
 
 ## TECH & TOOLS
